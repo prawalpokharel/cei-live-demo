@@ -5,3 +5,7 @@ gpu-burn/
 ghost.json
 *.log
 .DS_Store
+
+# per-run RunPod pod ids written by scripts/rent-up*.sh and live-up.sh
+.pods
+.pods-*

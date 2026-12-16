@@ -76,3 +76,7 @@ STAGE-RUNBOOK.md  demo-day pre-flight checklist
 Paper + full reproducibility (simulator, Philly trace adapter, ERCOT data):
 **github.com/prawalpokharel/self-tuning-cei-scheduler** · Product:
 **gpu.iversoncloud.com** · Patent pending, U.S. App. No. 64/138,779.
+
+## License
+
+MIT. See [LICENSE](LICENSE). To cite this work, use [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button).
