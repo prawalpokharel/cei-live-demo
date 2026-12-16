@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "cei-live-demo: live GPU demo of self-tuning CEI governance"
+type: software
+authors:
+  - family-names: Pokharel
+    given-names: Prawal
+    orcid: https://orcid.org/0009-0009-6997-6160
+repository-code: https://github.com/prawalpokharel/cei-live-demo
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Self-Tuning Governance of the Energy-Resilience Tradeoff in GPU Cluster Scheduling"
+  authors:
+    - family-names: Pokharel
+      given-names: Prawal
+      orcid: https://orcid.org/0009-0009-6997-6160
+  conference:
+    name: "IEEE Annual Information Technology, Electronics and Mobile Communication Conference (IEMCON)"
+  year: 2026
